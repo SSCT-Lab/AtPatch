@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atpatch"
+version = "1.0.0"
+description = "Detect and redistribute over-attention during PyTorch inference"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
+dependencies = ["torch>=2.5"]
+
+[project.optional-dependencies]
+experiments = [
+    "filelock>=3.13",
+    "torchvision>=0.20", "pandas>=2.0", "scikit-learn>=1.3", "matplotlib>=3.8",
+    "transformers>=4.48,<5", "vit-pytorch==1.27.4", "tab-transformer-pytorch==0.3.0",
+]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["atpatch"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

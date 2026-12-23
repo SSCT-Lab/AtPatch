@@ -1,0 +1,4 @@
+include src/logo.png src/logo.svg src/attention.svg
+include examples/quickstart.py
+recursive-include experiments *.py *.md
+recursive-include tests *.py

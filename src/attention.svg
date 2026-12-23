@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 232" width="760" height="232" role="img" aria-labelledby="title desc">
+  <title id="title">Repairing one column of a self-attention map</title>
+  <desc id="desc">The middle column is flagged. Its clean reference replaces the original weights. The first and third columns keep their ratio in each row.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; text-anchor: middle; font-weight: 600; fill: #182950 }
+    .heading { font-size: 20px; font-weight: 700 }
+    .action { font-size: 18px }
+    .cell { font-size: 19px; font-variant-numeric: tabular-nums }
+    .white { fill: white }
+    .frame { fill: #f6f9ff; stroke: #d8e3fa }
+    .arrow { stroke: #6178a5 }
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #101a2a; stroke: #293a56 }
+      .heading text, .action text { fill: #edf3ff }
+      .arrow { stroke: #9bb2dc }
+    }
+  </style>
+  <rect class="frame" x="1" y="1" width="758" height="230" rx="18"/>
+  <g class="heading">
+    <text x="148" y="39">Input attention</text>
+    <text x="612" y="39">Repaired attention</text>
+  </g>
+  <g class="action">
+    <text x="380" y="108">Restore key 2</text>
+    <path class="arrow" d="M302 129H458M448 119l10 10-10 10" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="380" y="166">Rescale keys 1 and 3</text>
+  </g>
+  <g class="cell" transform="translate(38 60)">
+    <g fill="#e0ebff">
+      <rect width="68" height="44" rx="8"/>
+      <rect y="52" width="68" height="44" rx="8" fill="#d1e2ff"/>
+      <rect y="104" width="68" height="44" rx="8"/>
+      <rect x="152" width="68" height="44" rx="8"/>
+      <rect x="152" y="52" width="68" height="44" rx="8"/>
+      <rect x="152" y="104" width="68" height="44" rx="8" fill="#d1e2ff"/>
+    </g>
+    <rect x="76" width="68" height="148" rx="9" fill="#ff9a45"/>
+    <path d="M76 48h68M76 100h68" stroke="#fff" stroke-width="2" opacity=".55"/>
+    <text x="34" y="29">0.10</text><text x="110" y="29">0.80</text><text x="186" y="29">0.10</text>
+    <text x="34" y="81">0.20</text><text x="110" y="81">0.70</text><text x="186" y="81">0.10</text>
+    <text x="34" y="133">0.05</text><text x="110" y="133">0.80</text><text x="186" y="133">0.15</text>
+  </g>
+  <g class="cell" transform="translate(502 60)">
+    <g fill="#b5d1ff">
+      <rect width="68" height="44" rx="8"/>
+      <rect y="52" width="68" height="44" rx="8" fill="#91baff"/>
+      <rect y="104" width="68" height="44" rx="8" fill="#d1e2ff"/>
+      <rect x="152" width="68" height="44" rx="8"/>
+      <rect x="152" y="52" width="68" height="44" rx="8" fill="#c4dcff"/>
+      <rect x="152" y="104" width="68" height="44" rx="8" fill="#91baff"/>
+    </g>
+    <rect x="76" width="68" height="148" rx="9" fill="#2d5ae5"/>
+    <path d="M76 48h68M76 100h68" stroke="#fff" stroke-width="2" opacity=".55"/>
+    <text x="34" y="29">0.40</text><text class="white" x="110" y="29">0.20</text><text x="186" y="29">0.40</text>
+    <text x="34" y="81">0.60</text><text class="white" x="110" y="81">0.10</text><text x="186" y="81">0.30</text>
+    <text x="34" y="133">0.20</text><text class="white" x="110" y="133">0.20</text><text x="186" y="133">0.60</text>
+  </g>
+</svg>
