@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 668 156" width="668" height="156" role="img" aria-labelledby="title">
+  <title id="title">AtPatch</title>
+  <defs>
+    <linearGradient id="rise" x1="15" y1="140" x2="82" y2="12" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2350ed"/>
+      <stop offset="1" stop-color="#40baff"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="77" y1="19" x2="130" y2="145" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#182caa"/>
+      <stop offset="1" stop-color="#4167ff"/>
+    </linearGradient>
+    <linearGradient id="patch" x1="62" y1="110" x2="145" y2="79" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff5c23"/>
+      <stop offset="1" stop-color="#ffb137"/>
+    </linearGradient>
+    <style>
+      @media (prefers-color-scheme: dark) {
+        #wordmark { fill: #eff5ff }
+        #fold stop:first-child { stop-color: #3154ed }
+        #fold stop:last-child { stop-color: #688bff }
+      }
+    </style>
+  </defs>
+  <path fill="url(#fold)" d="M76 10c12 0 20 6 25 18l18 44H80L60 22ZM98 118h40l7 17q4 10-7 10h-23q-6 0-9-7Z"/>
+  <path fill="url(#rise)" d="M101 28Q92 14 76 54L41 138q-3 7-10 7H10q-11 0-7-10L48 28Q55 10 74 10h2q18 0 25 18Z"/>
+  <path fill="url(#patch)" d="M77 80h29l-12 30H64q-7 0-4-7l7-16q3-7 10-7Zm37 0h24q8 0 5 7l-7 16q-3 7-10 7h-24Z"/>
+  <g id="wordmark" transform="translate(170 33)" fill="#14213e" fill-rule="evenodd">
+    <path d="M0 90 32 7Q35 0 42 0H51Q58 0 61 7L93 90H71L65 73H28L22 90ZM34 56H59L46.5 21Z"/>
+    <path d="M100 8H120V25H136V41H120V66Q120 75 129 75H136V90Q131 91 123 91Q100 91 100 68V41H90V25H100Z"/>
+    <path d="M149 90V0H186C207 0 221 12 221 32S207 64 186 64H170V90ZM170 46H185C195 46 200 41 200 32S195 18 185 18H170Z"/>
+    <path d="M222 57.5C222 37 235 23 253 23Q267 23 274 33V25H294V90H274V82Q267 92 253 92C235 92 222 78 222 57.5ZM242 57.5C242 68 249 75 258.5 75S275 68 275 57.5 268 40 258.5 40 242 47 242 57.5Z"/>
+    <path d="M312 8H332V25H348V41H332V66Q332 75 341 75H348V90Q343 91 335 91Q312 91 312 68V41H302V25H312Z"/>
+    <path d="M419 42 402 50C399 43 395 40 388 40C379 40 373 47 373 57.5S379 75 388 75C395 75 400 71 402 65L419 73C414 85 403 92 388 92C367 92 353 78 353 57.5S367 23 388 23C403 23 414 30 419 42Z"/>
+    <path d="M427 90V-3H447V33Q454 23 468 23Q493 23 493 51V90H473V54Q473 40 461 40Q447 40 447 56V90Z"/>
+  </g>
+</svg>
